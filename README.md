@@ -5,7 +5,7 @@
 
 ---
 
-## 📁 File Structure (Save Exactly Like This in VS Code)
+## 📁 File Structure
 
 ```
 career_recommender/          ← Your project root folder
@@ -24,7 +24,7 @@ career_recommender/          ← Your project root folder
 
 ---
 
-## 🚀 Quick Start (Frontend Only — No Server Needed)
+## 🚀 Quick Start 
 
 1. Open VS Code
 2. Open the `career_recommender/` folder  
@@ -37,37 +37,7 @@ career_recommender/          ← Your project root folder
 
 ---
 
-## 🗄️ Full Stack Setup (PHP + MySQL)
 
-### Step 1 — Install XAMPP
-Download from: https://www.apachefriends.org/  
-Install → Start **Apache** and **MySQL** in the XAMPP Control Panel.
-
-### Step 2 — Move Project Files
-Copy your `career_recommender/` folder to:
-```
-C:\xampp\htdocs\career_recommender\
-```
-
-### Step 3 — Create the Database
-Open **phpMyAdmin**: http://localhost/phpmyadmin  
-1. Click **New** → Database name: `career_recommender` → Create  
-2. Click **Import** → Choose `schema.sql` → Go ✅
-
-**OR** run in MySQL CLI:
-```bash
-mysql -u root -p < C:\xampp\htdocs\career_recommender\schema.sql
-```
-
-### Step 4 — Run the App
-Open: http://localhost/career_recommender/index.html
-
-### Step 5 — Test the API
-- All careers: http://localhost/career_recommender/api.php?action=careers
-- All courses: http://localhost/career_recommender/api.php?action=courses
-- Search history: http://localhost/career_recommender/api.php?action=history
-
----
 
 ## 🧠 ML Algorithm Explained
 
@@ -141,13 +111,6 @@ Results sorted by score → **Top 5** returned.
 
 ---
 
-## 🔧 Customization
-
-**Add a new career:**  
-Edit `dataset.js` → add an entry to `CAREER_DATASET` array.
-
-**Change weights:**  
-Edit `engine.js` → `const WEIGHTS = { skill: 3, interest: 2, education: 1 };`
 
 **Change color theme:**  
 Edit `style.css` → update CSS variables in `:root { }` block.
